@@ -22,12 +22,12 @@
 class Macsweep < Formula
   desc "CLI-first macOS system cleaner (scan, clean, maintenance, malware, brew)"
   homepage "https://macsweep.dev/"
-  url "https://github.com/VincentShipsIt/macsweep/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "fe92769032a8b67516011697ad483e9a1e38f0819bf8ae3a43de8c311552ce5b"
+  url "https://github.com/VincentShipsIt/macsweep/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "a536257e3b235ae90a1b2f09230f02778fb5024cd44a5d7209ace71b510058b9"
   license "MIT"
   head "https://github.com/VincentShipsIt/macsweep.git", branch: "master"
 
-  depends_on macos: :tahoe # macOS 26+ (matches Package.swift .macOS(.v26))
+  depends_on macos: :sequoia # macOS 15+ (matches Package.swift .macOS(.v15))
 
   def install
     # The SwiftPM package root is the `MacSweep/` subdirectory, not the repo
