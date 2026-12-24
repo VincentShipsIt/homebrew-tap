@@ -22,8 +22,8 @@
 class Macsweep < Formula
   desc "CLI-first macOS system cleaner (scan, clean, maintenance, malware, brew)"
   homepage "https://macsweep.dev/"
-  url "https://github.com/VincentShipsIt/macsweep/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "a536257e3b235ae90a1b2f09230f02778fb5024cd44a5d7209ace71b510058b9"
+  url "https://github.com/VincentShipsIt/macsweep/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "2526461580685da58aaae210e19b1e059098a4cc9355ee96d1fbc9003cc246b0"
   license "MIT"
   head "https://github.com/VincentShipsIt/macsweep.git", branch: "master"
 

@@ -1,6 +1,6 @@
 cask "macsweep" do
-  version "1.3.0"
-  sha256 "2a0a80e1f3340e725b79795936d6752f9b9ebbe975e5e82a398f34b4cad98532"
+  version "1.4.0"
+  sha256 "bfb6763f8d15f91e32912f1a61299bc4fd0f7ba556a5e0075cc48ca31830f474"
 
   url "https://github.com/VincentShipsIt/macsweep.dev/releases/download/v#{version}/macsweep-v#{version}-macos.zip"
   name "MacSweep"
