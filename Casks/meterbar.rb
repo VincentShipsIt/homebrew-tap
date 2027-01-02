@@ -1,6 +1,6 @@
 cask "meterbar" do
-  version "1.13.0"
-  sha256 "9fe925ba54d93c17caaab3bb6ea9ddbeb88eab331bf813bc2d3d2155747bb9cb"
+  version "1.13.1"
+  sha256 "1d1bd28ed8092b2c83c3f3e3481ea5b40bc604fc6970ca2a6e8afcdbbd6d0080"
 
   url "https://github.com/VincentShipsIt/meterbar.dev/releases/download/v#{version}/MeterBar-v#{version}.zip"
   name "MeterBar"
